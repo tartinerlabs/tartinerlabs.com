@@ -26,7 +26,7 @@
     --surface-foreground: var(--foreground);
     --overlay: var(--white);
     --overlay-foreground: var(--foreground);
-    --muted: oklch(0.55 0.015 240);
+    --muted: oklch(0.52 0.015 240);
     --scrollbar: oklch(0.87 0.006 240);
     --default: oklch(0.94 0.005 240);
     --default-foreground: var(--eclipse);
