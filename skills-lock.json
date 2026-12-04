@@ -1,22 +1,29 @@
 {
-  "version": 1,
   "skills": {
     "heroui-react": {
+      "computedHash": "",
       "source": "heroui-inc/heroui",
-      "sourceType": "github",
-      "computedHash": "c9e1bb41fbc3cee782faae08bd465ae05cd685a6ed7cc3392464fdf29b3ab467"
+      "sourceType": "github"
     },
     "next-dev-loop": {
-      "source": "vercel/next.js",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/next-dev-loop/SKILL.md",
-      "computedHash": "8ea79dc762e3915e411a33ab3ec74ee25fdce52bc458be4dbfc43cf9616542da"
+      "source": "vercel/next.js",
+      "sourceType": "github"
+    },
+    "next-performance": {
+      "commit": "b6698b99b7a7b73929a3f8b1bee21741175e54c5",
+      "computedHash": "2fb210201ecac38fa78da58ddeab7df296212f9522426ab4f69a010521c33123",
+      "skillPath": "skills/next-performance/SKILL.md",
+      "source": "vercel/next.js",
+      "sourceType": "github"
     },
     "portless": {
-      "source": "vercel-labs/portless",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/portless/SKILL.md",
-      "computedHash": "8229594f9f664d79159147d17bc0495df4b0bf00e2c0f693020afa4d949b24e9"
+      "source": "vercel-labs/portless",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
