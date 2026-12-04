@@ -16,6 +16,8 @@ const nextConfig: NextConfig = {
     mcpServer: true,
     typedEnv: true,
     turbopackRustReactCompiler: true,
+    requestInsights: true,
+    agentUpgrade: "latest",
   },
 };
 
