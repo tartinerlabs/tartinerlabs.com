@@ -17,6 +17,14 @@ const JSON_LD = {
   description:
     "A small software company in Singapore building simple, scalable, privacy-focused products that connect people and businesses.",
   sameAs: ["https://github.com/tartinerlabs"],
+  owns: [
+    {
+      "@type": "WebSite",
+      name: "Tartiner Labs Skills",
+      url: "https://skills.tartinerlabs.com",
+      sameAs: ["https://github.com/tartinerlabs/skills"],
+    },
+  ],
   address: {
     "@type": "PostalAddress",
     addressLocality: "Singapore",
@@ -70,6 +78,14 @@ const PRODUCTS = [
       "Private location timeline for iPhone. Your places and routes stay on your device.",
     href: "https://usetrace.app/",
     status: "Live · iOS",
+    live: true,
+  },
+  {
+    name: "Skills",
+    description:
+      "Free, open-source agent skills for Claude Code, Codex and Cursor: design reviews, safer commits and PRs, security checks.",
+    href: "https://skills.tartinerlabs.com/",
+    status: "Live · Open source",
     live: true,
   },
 ];
